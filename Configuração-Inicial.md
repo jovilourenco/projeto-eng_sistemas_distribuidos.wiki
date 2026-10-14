@@ -3,7 +3,7 @@
 ## Requisitos:
 - Docker instalado
 - Java (JDK 27)
-- VS Code + Extensões (_Spring Boot Extension Pack_)
+- VS Code + Extensões (_Spring Boot Extension Pack_, _Extension Pack for Java_)
 - Algum gerenciador de banco de dados (Recomendo o DBeaver)
 
 ## Passo a Passo
