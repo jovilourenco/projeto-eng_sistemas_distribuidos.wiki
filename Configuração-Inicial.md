@@ -18,8 +18,17 @@ OBS.: O container irá executar. Caso precise reiniciar o container por alguma a
 ```
 DB_USER=ticketflow
 DB_PASSWORD=ticketflow
+DB_HOST=localhost
+DB_PORT=5432
 DB_NAME=ticketflow_db
+DB_EVENTO_ASSENTO_NAME=evento_assento_db
+DB_RESERVA_NAME=reserva_db
+DB_PAGAMENTO_NAME=pagamento_db
 RABBITMQ_USER=admin
 RABBITMQ_PASSWORD=admin
 REDIS_PASSWORD=redis
 ```
+
+Com a extensão Extension Pack for Java instalada, os serviços devem aparecer dessa forma no canto inferior esquerdo do VS Code:
+
+<img width="460" height="175" alt="image" src="https://github.com/user-attachments/assets/043224b1-d52e-464f-be2f-2f9f7c79860c" />
