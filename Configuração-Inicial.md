@@ -13,3 +13,13 @@
 4. Após preencher, executar: `docker compose up -d`.
 
 OBS.: O container irá executar. Caso precise reiniciar o container por alguma atualização no compose, execute `docker-compose down -v`.
+
+.env padrão:
+```
+DB_USER=ticketflow
+DB_PASSWORD=ticketflow
+DB_NAME=ticketflow_db
+RABBITMQ_USER=admin
+RABBITMQ_PASSWORD=admin
+REDIS_PASSWORD=redis
+```
