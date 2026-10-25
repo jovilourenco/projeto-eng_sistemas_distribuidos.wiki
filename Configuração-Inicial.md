@@ -1,6 +1,6 @@
 # Configuração Inicial para execução do sistema
 
-## Requisitos:
+## Requisitos
 - Docker instalado
 - Java (JDK 27)
 - VS Code + Extensões (_Spring Boot Extension Pack_, _Extension Pack for Java_)
